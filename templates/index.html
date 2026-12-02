@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Checker Demo</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #ffffff;
+      color: #222222;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .box { width: 100%; max-width: 560px; padding: 24px; text-align: center; }
+    h1 { font-size: 24px; margin-bottom: 20px; }
+    input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 14px;
+      font-size: 16px;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+      outline: none;
+    }
+    input:focus { border-color: #555555; }
+    button {
+      margin-top: 14px;
+      padding: 12px 28px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #222222;
+      color: #ffffff;
+      cursor: pointer;
+    }
+    #msg { margin-top: 16px; color: #777777; min-height: 20px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Check a URL</h1>
+    <input type="text" id="url" placeholder="Paste a URL here, e.g. https://example.com">
+    <button onclick="demo()">Check</button>
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function demo() {
+      document.getElementById("msg").textContent = "Demo only. Checking is not connected yet.";
+    }
+  </script>
+</body>
+</html>
